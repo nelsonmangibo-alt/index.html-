@@ -1,6 +1,6 @@
-# Sorting Season – Online School Life Simulator
+#index html
 
-Open `index.html` in a modern browser to run the game.
+Open `index html` in a modern browser to run the game.
 
 ## Enable online multiplayer
 1. Create a Firebase project at https://console.firebase.google.com/.
